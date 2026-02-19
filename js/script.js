@@ -8,6 +8,6 @@ formulario.addEventListener('submit', function(event) {
     
     const nombreUsuario = document.getElementById('nombre').value;
 
-    // 3. Mostrar un alert al hacer clic (y procesar el form)
+
     alert("¡Hola " + nombreUsuario + "! Gracias por hacer clic.");
 });
