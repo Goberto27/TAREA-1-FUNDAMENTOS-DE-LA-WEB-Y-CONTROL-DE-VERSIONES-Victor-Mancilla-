@@ -1,29 +1,16 @@
-# Proyecto de Fundamentos Web 
+# Fundamentos de la Web
 
-Este proyecto demuestra la integración de HTML, estilos con CSS y funcionalidad dinámica con JavaScript.
+### 1. ¿Qué fue lo más difícil de este proceso?
+Lo más desafiante fue la configuración inicial del entorno de Git y la autenticación con GitHub mediante tokens, además de asegurar que la estructura de carpetas fuera reconocida correctamente por las rutas relativas en el HTML para el CSS y las imágenes.
 
-## 📝 Respuestas a la Práctica
+### 2. ¿Qué conceptos no entendieron completamente?
+Aunque se logró implementar, el flujo de trabajo de las ramas (branches) y la resolución de conflictos en Git es un área que requiere más práctica para entender cómo manejar versiones paralelas de un proyecto.
 
-### 1. Reflexión sobre el proceso de desarrollo
-Durante el desarrollo, lo más complejo fue lograr la correcta vinculación de los archivos externos (CSS y JS) y asegurar que el evento del formulario capturara los datos sin recargar la página prematuramente usando `event.preventDefault()`. 
+### 3. ¿Para qué sirve Git y por qué es importante?
+Git es un sistema de control de versiones que permite rastrear cada cambio realizado en el código. Es fundamental porque permite:
+- Mantener un historial completo del proyecto.
+- Trabajar de forma colaborativa sin sobrescribir el trabajo de otros.
+- Experimentar en ramas nuevas sin dañar la versión estable del software.
 
-### 2. ¿Qué es Git y para qué sirve?
-Git es un sistema de **control de versiones** distribuido. Sirve para registrar los cambios realizados en el código a lo largo del tiempo. Permite:
-- Volver a versiones anteriores si algo falla.
-- Trabajar en equipo sin sobrescribir el código de otros.
-- Mantener un historial organizado de la evolución del proyecto mediante "commits".
-
-### 3. Importancia de estructurar correctamente un proyecto
-Una estructura clara (separando carpetas como `/css` y `/js`) es fundamental por:
-- **Mantenibilidad:** Permite encontrar y corregir errores rápidamente.
-- **Escalabilidad:** Facilita el crecimiento del proyecto sin generar desorden.
-- **Profesionalismo:** Sigue los estándares de la industria, permitiendo que otros desarrolladores entiendan el flujo de trabajo.
-
-### 4. Dificultades encontradas
-* *Pendiente:* (Escribe aquí si tuviste problemas instalando Git o con alguna etiqueta de CSS en particular).
-
-## 🚀 Tecnologías utilizadas
-- HTML (Etiquetas semánticas: header, nav, main, section, footer)
-- CSS (Flexbox para centrado y Box Model)
-- JavaScript (DOM Manipulation y Event Listeners)
-- Git para el control de versiones
+### 4. ¿Por qué es importante estructurar bien un proyecto?
+Una buena estructura (separando HTML, CSS y JS en directorios) facilita la escalabilidad y el mantenimiento. Permite que cualquier desarrollador que se integre al proyecto entienda dónde encontrar cada recurso y reduce errores de carga de archivos.
